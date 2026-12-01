@@ -27,18 +27,18 @@
     "zod": "^4.1.0"
   },
   "devDependencies": {
-    "@axe-core/playwright": "^4.14.0",
-    "@playwright/test": "^1.56.0",
-    "@types/node": "^22.0.0",
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.11",
     "@types/qrcode": "^1.5.5",
-    "@types/react": "^19.2.0",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.2.0",
-    "@vitejs/plugin-react": "^5.0.0",
-    "fake-indexeddb": "^6.2.4",
-    "prettier": "^3.8.1",
-    "typescript": "~5.9.3",
-    "vite": "^7.1.0",
-    "vitest": "^5.0.5"
+    "@vitejs/plugin-react": "^6.3.0",
+    "fake-indexeddb": "^6.2.8",
+    "prettier": "^3.10.1",
+    "typescript": "~7.0.2",
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
   },
   "engines": {
     "node": ">=22.23.0"
