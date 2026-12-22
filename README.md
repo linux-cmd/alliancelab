@@ -4,7 +4,7 @@
 <p align="center">Created and maintained by <a href="https://github.com/linux-cmd">Abhijay Panwar</a>.</p>
 <p align="center"><a href="../../actions/workflows/check-release.yml"><img src="https://github.com/linux-cmd/alliancelab/actions/workflows/check-release.yml/badge.svg" alt="Build and checks"></a> <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-466747" alt="MIT license"></a> <a href="../../releases/tag/v1.1.0"><img src="https://img.shields.io/badge/release-v1.1.0-466747" alt="Version 1.1.0"></a></p>
 
-**[Open the app](https://alliancelab.vercel.app)** · [Download v1.1.0](https://github.com/linux-cmd/alliancelab/releases/tag/v1.1.0)
+**[Open the app](https://alliancelab.vercel.app)** · [Download v1.1.0](https://github.com/linux-cmd/alliancelab/releases/tag/v1.1.0) · [Devpost project](https://devpost.com/software/alliancelab)
 
 AllianceLab is an independent FRC scouting workspace that keeps working without venue Wi-Fi. Scouts record observations, compare the evidence, and prepare a pick list. No account, API key, or database server is needed.
 
