@@ -18,7 +18,8 @@ function summarizeTeam(event: ScoutEvent, rows: Match[], team: number) {
     if (group) group.push(row);
     else groups.set(row.match, [row]);
   }
-  // Multiple observers of one match never inflate the match count.
+  // Two scouts watching the same match still get one match in the average.
+  // If their reports conflict, leave that match out rather than picking a winner.
   const clean = [...groups.values()].filter((group) => !disputed.has(matchKey(group[0])));
   const scores = clean.map((group) =>
     mean(
